@@ -1,0 +1,17 @@
+{
+ "version": "1.0.0",
+ "code": 1,
+ "notes": [
+  "Первая версия: матчи, прогнозы, статистика, лиги, команды, точность и закрытый раздел"
+ ],
+ "android": {
+  "file": "FutbolnyProvidec-1.0.0.apk",
+  "size": 124424,
+  "sha256": "a92adcbc819c3fbeeec57285059d2cff343d231747b8ee127c53166d6a6d5e61"
+ },
+ "windows": {
+  "file": "FutbolnyProvidec-Setup-1.0.0.exe",
+  "size": 788992,
+  "sha256": "5bbcb8d3ff69c4f2984ed46dfa800b529d4dbb33e0aad795450c992283f5a1ca"
+ }
+}
